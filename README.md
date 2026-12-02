@@ -5,7 +5,9 @@ A register-level, bare-metal C automated plant irrigation controller built on th
 ![Hardware Setup](media/setup.jpg)
 
 ## Demo Video
-<!-- After pushing to GitHub, edit this file on GitHub and drag-and-drop your demo video right here -->
+
+
+
 
 ---
 
