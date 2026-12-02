@@ -2,7 +2,7 @@
 
 A register-level, bare-metal C automated plant irrigation controller built on the **STM32F407G-DISC1** development board—written from scratch without HAL or CubeMX generated drivers. The system monitors soil moisture, tracks real-world time, displays live status on an I2C LCD, streams UART telemetry, and controls a 5V submersible water pump through a fail-safe Finite State Machine (FSM).
 
-![Hardware Setup](media/setup.jpg)
+![Hardware Setup](media/Irrigation_System_Setup.jpeg)
 
 ## Demo Video
 
