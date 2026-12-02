@@ -1,8 +1,5 @@
 
 
-https://github.com/user-attachments/assets/80d54270-0733-494a-99a7-1602e735ca34
-
-
 
 # Bare-Metal STM32F407 Automated Irrigation System
 
@@ -11,6 +8,7 @@ A register-level, bare-metal C automated plant irrigation controller built on th
 ![Hardware Setup](media/Irrigation_System_Setup.jpeg)
 
 ## Demo Video
+https://github.com/user-attachments/assets/80d54270-0733-494a-99a7-1602e735ca34
 
 
 
