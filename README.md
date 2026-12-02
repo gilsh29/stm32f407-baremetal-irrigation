@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/80d54270-0733-494a-99a7-1602e735ca34
+
+
+
 # Bare-Metal STM32F407 Automated Irrigation System
 
 A register-level, bare-metal C automated plant irrigation controller built on the **STM32F407G-DISC1** development board—written from scratch without HAL or CubeMX generated drivers. The system monitors soil moisture, tracks real-world time, displays live status on an I2C LCD, streams UART telemetry, and controls a 5V submersible water pump through a fail-safe Finite State Machine (FSM).
